@@ -1,0 +1,75 @@
+Account Settings (student),"As a student, i want to edit my personal information and avatar in account settings so that my profile reflects accurate data about me.
+
+‌
+
+Acceptance Criteria:
+
+1. User shall be able to open the Account Settings page from the profile menu.
+2. User shall be able to upload or change thair avatar
+3. User shall be able to edit personal data fields: job title, location, company, website, and bio.
+4. User shall be able to edit demographic info:
+   1. Select who you are(Developer, IT professional, Creativ, Other);
+   2. Years of experience;
+   3. Level within organization
+   4. Industry;
+   5. Role;
+   6. Employment status;
+   7. Education level;
+   8. Year of birth.
+5. User shall be able to save the entered data using the 'Save demographic info' button."
+Favorites,"As a student, I want to add authors, schools, courses, and lectures to my favorites so that I can easily access them later.
+
+Acceptance Criteria:
+
+1. The user shall be able to click 'Add to Favorites' on author, school, course, and lecture pages.
+2. The user shall be able to open the Favorites page from the header.
+3. The Favorite page shall be divided into tabs: Authors, Schools, Courses, Lectures.
+4. The user shall be able to remove items from favorites.
+5. Each item in the Favorites shall be clickable and lead to its respective page."
+Reactions,"As a student, I want to react to lectures, courses, and articles using emojis so that I can quickly express my opinion.
+
+Acceptance Criteria:
+
+1. User shall be able to react with one emoji on course, article, and lecture pages.
+2. The user shall be able to change or remove their reaction.
+3. Reaction counters shall be visible to all users."
+Notification,"As a student, I want to be notified when followed content is updated so that I never miss anything important.
+
+‌
+
+Acceptance Criteria:
+
+1. A red dot shall appear on the notification icon in the header when there are new items.
+2. Clicking the icon shall open a dropdown with unread notifications.
+3. Notifications shall include:
+   1. Type(lecture,article,course);
+   2. Link to the corresponding page.
+4. Clicking on a notification shall mark it as read.
+5. Notification shall be listed from newest to oldest."
+Search,"As a student, I want to search for any type of content from the header so that I can quickly find what I need.
+
+‌
+
+Acceptance Criteria:
+
+1. The user shall be able to enter a search query into the search bar in the header.
+2. Pressing Enter or selecting from the dropdown shall open a Search Result page.
+3. Search result shall be grouped into sections:
+   1. Path;
+   2. Courses;
+   3. Lectures;
+   4. Authors;
+   5. Schools.
+4. Each result item shall be clickable and open the appropriate page.
+5. If no results are found, an appropriate message shall be shown."
+Subscription,"As a student, I want to follow authors and view related content, so that I can keep track of updates from creators I care about.
+
+‌
+
+Acceptance Criteria:
+
+1. The user shall be able to follow authors from their public profile using the “Follow“ button.
+2. The user shall be able to unfollow authors from the same profile or from the Followings list.
+3. User shall be able to open the Following page by navigating to: Profile menu → Profile → Followings.
+4. The Following page shall contain 3 tabs: authors, schools, and courses.
+5. Each item in the list shall be clickable and lead to the corresponding content page."
